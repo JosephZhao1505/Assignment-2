@@ -23,4 +23,14 @@ body{
   margin: 4px 2px;
   cursor: pointer;
   align-items: center;
+  border-radius: 20px;
+}
+
+style
+#rcorners1 {
+  border-radius: 25px;
+  background: #73AD21;
+  padding: 20px; 
+  width: 200px;
+  height: 150px;
 }
